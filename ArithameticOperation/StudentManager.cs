@@ -59,7 +59,7 @@ namespace ArithameticOperation
         public void AboveEighteen(int id)
         {
             var student = students.Where(sd => sd.Age >= id);
-            foreach(var st in students)
+            foreach(var st in student)
             {
                 Console.WriteLine(st.Name);
             }
